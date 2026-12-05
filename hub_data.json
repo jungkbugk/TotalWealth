@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05 15:01:27",
+  "timestamp": "2026-12-05 15:03:37",
   "risk": {
     "weights": {
       "KR": 0.4054,
@@ -19,25 +19,24 @@
     "drawdown": -0.0327,
     "peak_krw": 12852184.0,
     "day_change": {
+      "KR": 0.0,
       "US": -0.0073,
       "COIN": 0.0007
     },
-    "alerts": [
-      "⚠️ 국장 잔고 조회 실패 — 직전 값으로 표시 중"
-    ]
+    "alerts": []
   },
-  "total_net_worth_krw": 12432237.0,
+  "total_net_worth_krw": 12432238.0,
   "exchange_rate": 1318.0799560546875,
   "kr_minervini": {
     "status": "RUNNING",
-    "stale": true,
+    "stale": false,
     "strategy_name": "마크 미너비니 SEPA v3",
     "market": "KR",
     "holdings": [],
     "holdings_count": 0,
     "stocks_eval_krw": 0.0,
     "cash_krw": 5039466.0,
-    "parked_krw": 0.0,
+    "parked_krw": 4895940.0,
     "total_asset_krw": 5039466.0,
     "profit_pct": 0.79,
     "regime": "지수 50일선 동반 이탈 (현금 보존)"
@@ -308,8 +307,8 @@
     "spot_position": null,
     "cash_usdt": 1699.69,
     "total_asset_usdt": 1699.96,
-    "total_asset_krw": 2240686.0,
-    "btc_price": 44269.8,
+    "total_asset_krw": 2240687.0,
+    "btc_price": 44422.9,
     "pnl_usd": 0.0,
     "roe_pct": 0.0,
     "pnl_total_pct": 0.0,
