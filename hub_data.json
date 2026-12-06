@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06 22:15:17",
+  "timestamp": "2026-12-06 22:17:17",
   "risk": {
     "weights": {
       "KR": 0.4054,
@@ -25,7 +25,7 @@
     },
     "alerts": []
   },
-  "total_net_worth_krw": 12432257.0,
+  "total_net_worth_krw": 12432256.0,
   "exchange_rate": 1318.0799560546875,
   "kr_minervini": {
     "status": "RUNNING",
@@ -307,8 +307,8 @@
     "spot_position": null,
     "cash_usdt": 1699.69,
     "total_asset_usdt": 1699.98,
-    "total_asset_krw": 2240706.0,
-    "btc_price": 46653.4,
+    "total_asset_krw": 2240705.0,
+    "btc_price": 46589.2,
     "pnl_usd": 0.0,
     "roe_pct": 0.0,
     "pnl_total_pct": 0.0,
