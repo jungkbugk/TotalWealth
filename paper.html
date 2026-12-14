@@ -30,7 +30,7 @@ svg{width:100%;display:block}#legend{display:flex;gap:7px;flex-wrap:wrap}#legend
 <p class="muted">공개 시세 기반 가상 체결 · 약 2분마다 게시, 화면은 1분마다 확인합니다. 게시 지연이 있을 수 있습니다. 청산가는 추정치입니다.</p>
 </main><script>
 const $=id=>document.getElementById(id),ids=['98B50','101A','102B','102BC','102AB_star'],name=i=>ids[i].replace('_star','★'),colors=['#2468df','#de7730','#039773','#934fcd','#cc386c'];
-let data,period=3,selected=0,focus=-1,failed=false;
+let lastDirect=0,data,period=3,selected=0,focus=-1,failed=false;
 const fmt=(x,n=2)=>Number(x).toLocaleString('en-US',{minimumFractionDigits:n,maximumFractionDigits:n}), pct=x=>x==null?'—':(x>0?'+':'')+fmt(x)+'%', cls=x=>x>0?'up':x<0?'down':'',dot=i=>'<i class="marker" style="background:'+colors[i]+'"></i>',dt=t=>new Date((t+32400)*1000).toISOString().slice(5,19).replace('T',' ');
 function statusLine(){
  const bad=failed||!data||Math.abs(Date.now()/1000-data.asof)>360||data.error;
@@ -67,9 +67,17 @@ async function load(){
  try{
  const res=await fetch('https://raw.githubusercontent.com/jungkbugk/TotalWealth/data/paper106.json?t='+Math.floor(Date.now()/60000),{cache:'no-store',signal:AbortSignal.timeout(15000)});
  if(!res.ok)throw Error();
- const d=await res.json();
+ let d=await res.json();
+ if(Date.now()/1000-d.asof>145 && Date.now()-lastDirect>125000){
+   lastDirect=Date.now();
+   try{
+    const latest=await fetch('https://api.github.com/repos/jungkbugk/TotalWealth/contents/paper106.json?ref=data&t='+Math.floor(Date.now()/60000),{headers:{Accept:'application/vnd.github.raw+json'},cache:'no-store',signal:AbortSignal.timeout(9000)});
+    if(latest.ok){const fresh=await latest.json();if(fresh.asof>d.asof)d=fresh}
+   }catch(ignore){}
+ }
+ if(data&&d.asof<data.asof)d=data;
  if(d.version!==1||!ids.every((x,i)=>d.accounts[i].id===x)||!d.curve.length||d.accounts.some(x=>x.position&&!['ETH','SOL','BNB','XRP'].includes(x.position[0])))throw Error();
- if(data&&d.asof<data.asof)throw Error();
+
  data=d;failed=false;
  $('stamp').textContent='계좌별 1,700 USDT · 시세 '+dt(d.asof)+' KST';
  $('audit').textContent=(d.audit===1?'최근 신호·원장 일치':d.audit===-1?'대조 확인 필요':'대조 대기')+(d.checked?' · '+dt(d.checked).slice(6,11):'');
