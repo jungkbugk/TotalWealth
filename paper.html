@@ -109,7 +109,7 @@ function rank(){
  $('list').innerHTML=ids.map((_,i)=>i).sort((a,b)=>r(data.accounts[b])-r(data.accounts[a])).map(i=>{
  let x=data.accounts[i],p=x.position;
  return '<button class="rank '+(i===selected?'selected':'')+'" onclick="choose('+i+')"><b>'+dot(i)+name(i)+'<small>'+(p?p[0]+(p[1]===1?' 롱 ':' 숏 ')+p[2]+'×':'대기')+'</small></b><span>'+fmt(x.equity)+'</span><b class="'+cls(r(x))+'">'+pct(r(x))+'</b><span>'+fmt(x.dd,1)+'%</span><span>›</span></button>'}).join('');
- const x=data.accounts[selected],p=x.position,items=[['실현손익',fmt(x.realized)],['미실현손익',fmt(x.floating)],['승률',x.closed?pct(100*x.wins/x.closed):'—'],['종료 / 강제청산',x.closed+' / '+x.liq]];
+ const x=data.accounts[selected],p=x.position,items=[['실현손익',fmt(x.realized)],['미실현손익',fmt(x.floating)],['승률',x.closed?pct(100*x.wins/x.closed):'—'],['종료 / 강제청산',x.closed+' / '+(x.liqs??x.liq??'--')]];
  if(p)items.push(['포지션',p[0]+(p[1]===1?' 롱 ':' 숏 ')+p[2]+'×'],['평균 진입가',fmt(p[3],4)],['표시가격',fmt(p[4],4)],['예상 청산가',fmt(p[5],4)]);
  $('detail').innerHTML='<b>'+dot(selected)+name(selected)+'</b> · '+(p?'보유 중':'보유 포지션 없음')+'<div class="metrics">'+items.map(([k,v])=>'<div><small>'+k+'</small><b>'+v+'</b></div>').join('')+'</div>';
 }
