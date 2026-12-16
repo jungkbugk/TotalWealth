@@ -20,6 +20,48 @@ svg{width:100%;display:block}#legend{display:flex;gap:7px;flex-wrap:wrap}#legend
 <nav><a href="./">‹ Total Wealth</a><span class="tag">모의 전용 · 총자산 제외</span></nav>
 <header><h1>코인 모의매매 연구소</h1><span id="status" class="warn">연결 중</span></header>
 <div class="muted" id="stamp">7개 계좌 · 계좌별 원금 1,700 USDT</div>
+<section id="demo216" aria-labelledby="d216title">
+<style>
+#demo216 .drow{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center}
+#demo216 .dmetric{background:#eef6f3;padding:16px;border-radius:14px;margin:12px 0}
+#demo216 strong{font-size:clamp(20px,4vw,27px);display:block;color:#145344}
+#demo216 .warn{background:#fff0db;color:#894806}
+#demo216 small{display:block}
+</style>
+<div class="drow"><h2 id="d216title">213ABC 90% · 바이낸스 데모</h2><span class="tag" id="d216status" role="status">조회 중</span></div>
+<small>216차 · 전액 복리 · 격리 선물 · 실계좌와 별도</small>
+<div class="dmetric drow"><div><small>최근 정산액 · USDT</small><strong id="d216nav">—</strong></div><div id="d216legs">포지션 및 보호 주문 조회 중</div></div>
+<div class="drow"><span id="d216check">감시기 확인 중</span><small id="d216time"></small></div>
+<small>초기 1,700 USDT에 데모 시험 비용 포함 · 미실현 손익 제외 · 약 2분마다 게시</small>
+<script>
+(()=>{
+const el=k=>document.getElementById('d216'+k),status=el('status');
+let last=0;
+async function update(){
+for(const url of ['https://raw.githubusercontent.com/jungkbugk/TotalWealth/data/demo216.json?', 'https://api.github.com/repos/jungkbugk/TotalWealth/contents/demo216.json?ref=data&']){
+ try{
+ const r=await fetch(url+'t='+Math.floor(Date.now()/60000),{cache:'no-store',signal:AbortSignal.timeout(9000),headers:url.includes('api.github')?{Accept:'application/vnd.github.raw+json'}:{}});
+ if(!r.ok)continue;
+ const d=await r.json(),age=Date.now()/1000-d.asof;
+ if(d.version!==1||!Number.isInteger(d.asof)||d.asof<last||age< -60||![d.positions,d.guards].every(n=>Number.isInteger(n)&&n>=0)||!['waiting','holding','hold'].includes(d.state))continue;
+ last=d.asof;
+ el('nav').textContent=d.matched&&Number.isFinite(d.equity)?d.equity.toLocaleString('ko-KR',{minimumFractionDigits:4,maximumFractionDigits:4}):'—';
+ el('legs').textContent='포지션 '+d.positions+'건 · 보호 주문 '+d.guards+'건';
+ el('time').textContent=new Date(1000*d.asof).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'})+' KST';
+ if(age>300)continue;
+ const ok=d.watch&&d.matched&&d.state!=='hold';
+ el('check').textContent=(d.watch?'감시 정상':'감시 확인 필요')+' · '+(d.matched?'장부 일치':'정산 확인 필요');
+ status.textContent=ok?(d.state==='holding'?'보유 중':'신호 대기'):'점검 필요';
+ status.className='tag'+(ok?'':' warn');return
+ }catch{}
+}
+status.textContent=last?'갱신 지연':'조회 실패';status.className='tag warn';el('check').textContent='현재 상태 확인 불가';
+}
+update();setInterval(update,60000);
+})();
+</script>
+</section>
+
 <section id="pair200" aria-labelledby="pairTitle">
 <style>
 #pair200 .pairbox{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 10px}
