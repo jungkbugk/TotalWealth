@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20 02:46:39",
+  "timestamp": "2026-12-20 02:48:39",
   "risk": {
     "weights": {
       "KR": 0.4068,
@@ -342,7 +342,7 @@
     "cash_usdt": 1708.14,
     "total_asset_usdt": 1708.43,
     "total_asset_krw": 2296158.0,
-    "btc_price": 46779.2,
+    "btc_price": 46823.6,
     "pnl_usd": 0,
     "roe_pct": 0.0,
     "pnl_total_pct": 0.0,
