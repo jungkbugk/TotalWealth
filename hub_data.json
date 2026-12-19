@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-19 20:40:01",
+  "timestamp": "2026-12-19 20:42:01",
   "risk": {
     "weights": {
-      "KR": 0.4067,
-      "US": 0.4044,
+      "KR": 0.4068,
+      "US": 0.4045,
       "COIN": 0.1888
     },
     "target": {
@@ -12,20 +12,20 @@
       "COIN": 0.2
     },
     "drift": {
-      "KR": 0.0067,
-      "US": 0.0044,
+      "KR": 0.0068,
+      "US": 0.0045,
       "COIN": -0.0112
     },
-    "drawdown": -0.0534,
+    "drawdown": -0.0535,
     "peak_krw": 12852184.0,
     "day_change": {
       "KR": -0.0034,
       "US": 0.0032,
-      "COIN": 0.005
+      "COIN": 0.0049
     },
     "alerts": []
   },
-  "total_net_worth_krw": 12165484.0,
+  "total_net_worth_krw": 12165086.0,
   "exchange_rate": 1344.02001953125,
   "kr_minervini": {
     "status": "RUNNING",
@@ -330,9 +330,9 @@
     "exchange_rate": 1344.02001953125
   },
   "binance_coin": {
-    "status": "RUNNING",
+    "status": "BLOCKED",
     "stale": false,
-    "strategy_name": "213ABC-90+알트 칸 · 실전",
+    "strategy_name": "213ABC-90+알트 칸 · 주문 점검",
     "market": "COIN",
     "position": {
       "symbol": "NOTUSDT",
@@ -377,10 +377,10 @@
         "contracts": 23.0,
         "entry_price": 3.552839130435,
         "leverage": 2,
-        "current_price": 3.5692,
+        "current_price": 3.5622,
         "margin": 40.8576500000025,
-        "pnl_usd": 0.37630001,
-        "roe_pct": 0.9210025784644417,
+        "pnl_usd": 0.21530001,
+        "roe_pct": 0.5269515256016605,
         "liquidation": 1.8252491,
         "stop_price": 2.0369,
         "tag": "알트 칸",
@@ -392,10 +392,10 @@
         "contracts": 1124.0,
         "entry_price": 0.07572,
         "leverage": 2,
-        "current_price": 0.0796,
+        "current_price": 0.07948,
         "margin": 42.55464,
-        "pnl_usd": 4.36112,
-        "roe_pct": 10.248283148441626,
+        "pnl_usd": 4.22624,
+        "roe_pct": 9.93132593766508,
         "liquidation": 0.03859424,
         "stop_price": 0.04251,
         "tag": "알트 칸",
@@ -406,12 +406,12 @@
     "spot_qty": 6e-06,
     "spot_position": null,
     "cash_usdt": 1701.39,
-    "total_asset_usdt": 1709.14,
-    "total_asset_krw": 2297125.0,
-    "btc_price": 47237.8,
-    "pnl_usd": 7.46,
-    "roe_pct": 5.92,
-    "pnl_total_pct": 0.44,
-    "profit_pct": -7.66
+    "total_asset_usdt": 1708.85,
+    "total_asset_krw": 2296727.0,
+    "btc_price": 47194.2,
+    "pnl_usd": 7.16,
+    "roe_pct": 5.69,
+    "pnl_total_pct": 0.42,
+    "profit_pct": -7.68
   }
 }
