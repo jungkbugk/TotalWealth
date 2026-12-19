@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20 00:20:39",
+  "timestamp": "2026-12-20 00:22:39",
   "risk": {
     "weights": {
       "KR": 0.4068,
@@ -330,9 +330,9 @@
     "exchange_rate": 1344.02001953125
   },
   "binance_coin": {
-    "status": "BLOCKED",
+    "status": "RUNNING",
     "stale": false,
-    "strategy_name": "213ABC-90+알트 칸 · 주문 점검",
+    "strategy_name": "213ABC-90+알트 칸 · 실전",
     "market": "COIN",
     "position": null,
     "positions": [],
@@ -342,7 +342,7 @@
     "cash_usdt": 1708.14,
     "total_asset_usdt": 1708.43,
     "total_asset_krw": 2296162.0,
-    "btc_price": 47293.3,
+    "btc_price": 47318.0,
     "pnl_usd": 0,
     "roe_pct": 0.0,
     "pnl_total_pct": 0.0,
