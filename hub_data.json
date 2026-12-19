@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19 22:27:32",
+  "timestamp": "2026-12-19 22:30:39",
   "risk": {
     "weights": {
       "KR": 0.4068,
@@ -20,10 +20,11 @@
     "peak_krw": 12852184.0,
     "day_change": {
       "KR": -0.0034,
-      "US": 0.0032,
-      "COIN": 0.0046
+      "US": 0.0032
     },
-    "alerts": []
+    "alerts": [
+      "⚠️ 코인 잔고 조회 실패 — 직전 값으로 표시 중"
+    ]
   },
   "total_net_worth_krw": 12164521.0,
   "exchange_rate": 1344.02001953125,
@@ -331,7 +332,7 @@
   },
   "binance_coin": {
     "status": "BLOCKED",
-    "stale": false,
+    "stale": true,
     "strategy_name": "213ABC-90+알트 칸 · 주문 점검",
     "market": "COIN",
     "position": null,
