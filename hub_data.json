@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19 23:08:39",
+  "timestamp": "2026-12-19 23:10:39",
   "risk": {
     "weights": {
       "KR": 0.4068,
@@ -331,9 +331,9 @@
     "exchange_rate": 1344.02001953125
   },
   "binance_coin": {
-    "status": "STALE",
+    "status": "BLOCKED",
     "stale": true,
-    "strategy_name": "213ABC-90+알트 칸 · 응답 지연",
+    "strategy_name": "213ABC-90+알트 칸 · 주문 점검",
     "market": "COIN",
     "position": null,
     "positions": [],
