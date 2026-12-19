@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-19 16:42:01",
+  "timestamp": "2026-12-19 16:44:04",
   "risk": {
     "weights": {
       "KR": 0.4069,
       "US": 0.4046,
-      "COIN": 0.1886
+      "COIN": 0.1885
     },
     "target": {
       "US": 0.4,
@@ -14,18 +14,18 @@
     "drift": {
       "KR": 0.0069,
       "US": 0.0046,
-      "COIN": -0.0114
+      "COIN": -0.0115
     },
-    "drawdown": -0.0537,
+    "drawdown": -0.0538,
     "peak_krw": 12852184.0,
     "day_change": {
       "KR": -0.0034,
       "US": 0.0032,
-      "COIN": 0.0034
+      "COIN": 0.0032
     },
     "alerts": []
   },
-  "total_net_worth_krw": 12161689.0,
+  "total_net_worth_krw": 12161374.0,
   "exchange_rate": 1344.02001953125,
   "kr_minervini": {
     "status": "RUNNING",
@@ -340,10 +340,10 @@
       "contracts": 305865.0,
       "entry_price": 0.000278,
       "leverage": 2,
-      "current_price": 0.000285,
+      "current_price": 0.00028509,
       "margin": 42.515235,
-      "pnl_usd": 2.141055,
-      "roe_pct": 5.035971223021583,
+      "pnl_usd": 2.16858285,
+      "roe_pct": 5.100719424460432,
       "liquidation": 0.0001406,
       "stop_price": 0.0001549,
       "tag": "알트 칸",
@@ -359,10 +359,10 @@
         "contracts": 305865.0,
         "entry_price": 0.000278,
         "leverage": 2,
-        "current_price": 0.000285,
+        "current_price": 0.00028509,
         "margin": 42.515235,
-        "pnl_usd": 2.141055,
-        "roe_pct": 5.035971223021583,
+        "pnl_usd": 2.16858285,
+        "roe_pct": 5.100719424460432,
         "liquidation": 0.0001406,
         "stop_price": 0.0001549,
         "tag": "알트 칸",
@@ -377,10 +377,10 @@
         "contracts": 23.0,
         "entry_price": 3.552839130435,
         "leverage": 2,
-        "current_price": 3.44053278,
+        "current_price": 3.44128091,
         "margin": 40.8576500000025,
-        "pnl_usd": -2.58304605,
-        "roe_pct": -6.322062208668003,
+        "pnl_usd": -2.56583906,
+        "roe_pct": -6.279947720928255,
         "liquidation": 1.84961597,
         "stop_price": 2.0369,
         "tag": "알트 칸",
@@ -392,10 +392,10 @@
         "contracts": 1124.0,
         "entry_price": 0.07572,
         "leverage": 2,
-        "current_price": 0.08096646,
+        "current_price": 0.08071819,
         "margin": 42.55464,
-        "pnl_usd": 5.89702104,
-        "roe_pct": 13.857527733755944,
+        "pnl_usd": 5.61796556,
+        "roe_pct": 13.20176967776017,
         "liquidation": 0.03872768,
         "stop_price": 0.04251,
         "tag": "알트 칸",
@@ -406,12 +406,12 @@
     "spot_qty": 6e-06,
     "spot_position": null,
     "cash_usdt": 1700.58,
-    "total_asset_usdt": 1706.32,
-    "total_asset_krw": 2293330.0,
-    "btc_price": 47156.2,
-    "pnl_usd": 5.46,
-    "roe_pct": 4.33,
-    "pnl_total_pct": 0.32,
-    "profit_pct": -7.81
+    "total_asset_usdt": 1706.09,
+    "total_asset_krw": 2293015.0,
+    "btc_price": 47087.9,
+    "pnl_usd": 5.22,
+    "roe_pct": 4.15,
+    "pnl_total_pct": 0.31,
+    "profit_pct": -7.82
   }
 }
