@@ -5,19 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#FBF4E9">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Total Wealth">
+<link rel="manifest" href="manifest.json">
 <title>3대 퀀트 자동매매 통합 관제 허브 | Total Wealth</title>
 <style>
   body { background:#FBF4E9; color:#4A3A30; margin:0; }
   #hub-status { position:fixed; right:10px; bottom:8px; font:11px/1.4 -apple-system,"Segoe UI","Noto Sans KR",sans-serif; color:#8C7A6B;
                 background:rgba(246,236,221,.95); border:none; border-radius:8px; padding:4px 10px; z-index:99; }
   #hub-status.err { color:#C8414F; }
+  #hub-bar { position:fixed; right:10px; bottom:calc(10px + env(safe-area-inset-bottom)); display:flex; align-items:center; gap:8px; z-index:99; }
+  #hub-bar #hub-status { position:static; }
+  #hub-refresh { border:none; border-radius:9999px; background:#F3E3C8; color:#8A3B08; font:800 14px -apple-system,"Segoe UI","Noto Sans KR",sans-serif;
+                 padding:10px 16px; cursor:pointer; }
+  #hub-refresh:disabled { opacity:.55; cursor:default; }
   .eq-btn { background:transparent; color:#8C7A6B; border:none; border-radius:6px; padding:2px 10px; margin-left:6px; font-size:11px; cursor:pointer; }
   .eq-btn.on { background:#F3E3C8; color:#8A3B08; font-weight:800; }
 </style>
 </head>
 <body>
 <div id="app"><p style="padding:40px;text-align:center;color:#8C7A6B;font-family:sans-serif">데이터 불러오는 중…</p></div>
-<div id="hub-status">로딩 중</div>
+<div id="hub-bar"><div id="hub-status">불러오는 중</div><button id="hub-refresh" type="button" onclick="load(true)">↻ 새로고침</button></div>
 <script src="https://cdn.jsdelivr.net/npm/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
 <script>
   // 데이터(hub_fragment.html)는 Pages 빌드를 거치지 않는 'data' 브랜치에서 60초마다 직접 불러옵니다.
@@ -25,7 +33,8 @@
   const CHART_RAW = RAW.replace("hub_fragment.html", "hub_charts.json");
   var CH = { data: null, t: 0 };
   async function chartData() {
-    if (CH.data && Date.now() - CH.t < 300000) return CH.data;
+    if (CH.data && Date.now() - CH.t < (CH.force ? 60000 : 300000)) return CH.data;
+    CH.force = false;
     try {
       var r = await fetch(CHART_RAW + "?t=" + Math.floor(Date.now() / 300000), { cache: "no-store" });
       if (r.ok) { CH.data = await r.json(); CH.t = Date.now(); }
@@ -129,12 +138,28 @@
     document.querySelectorAll('.tab-btn').forEach(function (b, i) { b.classList.toggle('active', i === idx); });
     document.querySelectorAll('.tab-pane').forEach(function (p) { p.classList.toggle('active', p.id === activeTab); });
   }
-  async function load() {
-    var st = document.getElementById("hub-status");
+  // 갱신은 앱을 열 때(다시 화면에 돌아올 때 포함)와 새로고침 버튼으로만 한다. 자동 주기 갱신 없음.
+  var MIN_GAP = 15000;          // 15초 안에 다시 누르면 요청하지 않음
+  var lastTry = 0, lastOk = 0, busy = null;
+  function hhmm(t) { return new Date(t).toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit" }); }
+  async function load(manual) {
+    var st = document.getElementById("hub-status"), btn = document.getElementById("hub-refresh");
+    var now = Date.now();
+    if (busy) { if (manual) st.textContent = "불러오는 중이에요"; return; }
+    if (now - lastTry < MIN_GAP) {
+      if (manual) { st.className = ""; st.textContent = "방금 갱신했어요 · " + Math.ceil((MIN_GAP - (now - lastTry)) / 1000) + "초 뒤 가능"; }
+      return;
+    }
+    lastTry = now;
+    busy = new AbortController();
+    var timer = setTimeout(function () { busy && busy.abort(); }, 12000);
+    btn.disabled = true; st.className = ""; st.textContent = "불러오는 중";
     try {
-      var r = await fetch(RAW + "?t=" + Math.floor(Date.now() / 20000), { cache: "no-store" });
+      var r = await fetch(RAW + "?t=" + Math.floor(now / 10000), { cache: "no-store", signal: busy.signal });
       if (!r.ok) throw new Error("HTTP " + r.status);
-      document.getElementById("app").innerHTML = await r.text();
+      var html = await r.text();
+      var y = window.scrollY;
+      document.getElementById("app").innerHTML = html;
       const nav=document.querySelector('#app .tab-nav');
       if(nav){
         const paper=document.createElement('a');
@@ -144,13 +169,22 @@
         nav.insertBefore(paper,nav.children[1]||null);
       }
       restoreTab();
+      if (manual) CH.force = true;
       drawCharts();
-      st.className = ""; st.textContent = "자동 갱신 60초 · " + new Date().toLocaleTimeString("ko-KR");
+      if (manual) window.scrollTo(0, y);
+      lastOk = Date.now();
+      st.className = ""; st.textContent = hhmm(lastOk) + " 갱신";
     } catch (e) {
-      st.className = "err"; st.textContent = "갱신 실패(" + e.message + ") · 재시도 중";
+      st.className = "err"; st.textContent = (e.name === "AbortError" ? "응답이 늦어 취소" : "갱신 실패(" + e.message + ")") + " · 다시 눌러 주세요";
+    } finally {
+      clearTimeout(timer); busy = null;
+      setTimeout(function () { btn.disabled = false; }, 1500);
     }
   }
-  load(); setInterval(load, 60000);
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "visible" && Date.now() - lastOk > 60000) load(false);
+  });
+  load(false);
 </script>
 </body>
 </html>
