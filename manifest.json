@@ -1,0 +1,13 @@
+{
+  "name": "Total Wealth",
+  "short_name": "Total Wealth",
+  "description": "국장·미장·코인 퀀트 봇 통합 현황",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF4E9",
+  "theme_color": "#FBF4E9",
+  "lang": "ko",
+  "icons": []
+}
