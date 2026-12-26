@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-26 19:52:33",
+  "timestamp": "2026-12-26 19:56:29",
   "risk": {
     "weights": {
       "KR": 0.4165,
-      "US": 0.4215,
+      "US": 0.4214,
       "COIN": 0.1621
     },
     "target": {
@@ -13,7 +13,7 @@
     },
     "drift": {
       "KR": 0.0165,
-      "US": 0.0215,
+      "US": 0.0214,
       "COIN": -0.0379
     },
     "drawdown": -0.076,
@@ -21,11 +21,11 @@
     "day_change": {
       "KR": 0.0,
       "US": -0.007,
-      "COIN": -0.0074
+      "COIN": -0.0071
     },
     "alerts": []
   },
-  "total_net_worth_krw": 11875343.0,
+  "total_net_worth_krw": 11875940.0,
   "exchange_rate": 1332.780029296875,
   "kr_minervini": {
     "status": "RUNNING",
@@ -330,10 +330,10 @@
       "contracts": 0.194,
       "entry_price": 1525.76,
       "leverage": 2,
-      "current_price": 1572.0,
+      "current_price": 1574.3,
       "margin": 147.99872,
-      "pnl_usd": 8.97056,
-      "roe_pct": 6.061241610738255,
+      "pnl_usd": 9.41676,
+      "roe_pct": 6.362730704697987,
       "liquidation": 767.49203158,
       "stop_price": 842.62,
       "tag": "알트 칸",
@@ -352,10 +352,10 @@
         "contracts": 0.194,
         "entry_price": 1525.76,
         "leverage": 2,
-        "current_price": 1572.0,
+        "current_price": 1574.3,
         "margin": 147.99872,
-        "pnl_usd": 8.97056,
-        "roe_pct": 6.061241610738255,
+        "pnl_usd": 9.41676,
+        "roe_pct": 6.362730704697987,
         "liquidation": 767.49203158,
         "stop_price": 842.62,
         "tag": "알트 칸",
@@ -372,12 +372,12 @@
     "spot_qty": 6e-06,
     "spot_position": null,
     "cash_usdt": 1434.67,
-    "total_asset_usdt": 1443.94,
-    "total_asset_krw": 1924452.0,
-    "btc_price": 49147.6,
-    "pnl_usd": 8.97,
-    "roe_pct": 6.06,
-    "pnl_total_pct": 0.62,
-    "profit_pct": -21.99
+    "total_asset_usdt": 1444.39,
+    "total_asset_krw": 1925049.0,
+    "btc_price": 49335.7,
+    "pnl_usd": 9.42,
+    "roe_pct": 6.36,
+    "pnl_total_pct": 0.65,
+    "profit_pct": -21.96
   }
 }
