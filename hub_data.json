@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-26 19:30:30",
+  "timestamp": "2026-12-26 19:32:31",
   "risk": {
     "weights": {
       "KR": 0.4165,
       "US": 0.4215,
-      "COIN": 0.1619
+      "COIN": 0.162
     },
     "target": {
       "US": 0.4,
@@ -14,18 +14,18 @@
     "drift": {
       "KR": 0.0165,
       "US": 0.0215,
-      "COIN": -0.0381
+      "COIN": -0.038
     },
-    "drawdown": -0.0762,
+    "drawdown": -0.0761,
     "peak_krw": 12852184.0,
     "day_change": {
       "KR": 0.0,
       "US": -0.007,
-      "COIN": -0.0085
+      "COIN": -0.0081
     },
     "alerts": []
   },
-  "total_net_worth_krw": 11873224.0,
+  "total_net_worth_krw": 11873976.0,
   "exchange_rate": 1332.780029296875,
   "kr_minervini": {
     "status": "RUNNING",
@@ -330,10 +330,10 @@
       "contracts": 0.194,
       "entry_price": 1525.76,
       "leverage": 2,
-      "current_price": 1563.81,
+      "current_price": 1566.71604423,
       "margin": 147.99872,
-      "pnl_usd": 7.3817,
-      "roe_pct": 4.987678271812081,
+      "pnl_usd": 7.94547258,
+      "roe_pct": 5.368608985266899,
       "liquidation": 767.49203158,
       "stop_price": 842.62,
       "tag": "알트 칸",
@@ -352,10 +352,10 @@
         "contracts": 0.194,
         "entry_price": 1525.76,
         "leverage": 2,
-        "current_price": 1563.81,
+        "current_price": 1566.71604423,
         "margin": 147.99872,
-        "pnl_usd": 7.3817,
-        "roe_pct": 4.987678271812081,
+        "pnl_usd": 7.94547258,
+        "roe_pct": 5.368608985266899,
         "liquidation": 767.49203158,
         "stop_price": 842.62,
         "tag": "알트 칸",
@@ -372,12 +372,12 @@
     "spot_qty": 6e-06,
     "spot_position": null,
     "cash_usdt": 1434.67,
-    "total_asset_usdt": 1442.35,
-    "total_asset_krw": 1922333.0,
-    "btc_price": 48927.4,
-    "pnl_usd": 7.38,
-    "roe_pct": 4.99,
-    "pnl_total_pct": 0.51,
-    "profit_pct": -22.07
+    "total_asset_usdt": 1442.91,
+    "total_asset_krw": 1923085.0,
+    "btc_price": 49030.5,
+    "pnl_usd": 7.95,
+    "roe_pct": 5.37,
+    "pnl_total_pct": 0.55,
+    "profit_pct": -22.04
   }
 }
