@@ -1,8 +1,8 @@
 {
-  "timestamp": "2027-01-02 19:22:07",
+  "timestamp": "2027-01-02 19:24:07",
   "risk": {
     "weights": {
-      "KR": 0.4193,
+      "KR": 0.4192,
       "US": 0.4184,
       "COIN": 0.1623
     },
@@ -12,7 +12,7 @@
       "COIN": 0.2
     },
     "drift": {
-      "KR": 0.0193,
+      "KR": 0.0192,
       "US": 0.0184,
       "COIN": -0.0377
     },
@@ -21,11 +21,11 @@
     "day_change": {
       "KR": 0.0,
       "US": 0.0,
-      "COIN": -0.015
+      "COIN": -0.0147
     },
     "alerts": []
   },
-  "total_net_worth_krw": 11696654.0,
+  "total_net_worth_krw": 11697255.0,
   "exchange_rate": 1326.800048828125,
   "kr_minervini": {
     "status": "RUNNING",
@@ -313,10 +313,10 @@
       "contracts": 0.27,
       "entry_price": 1638.87,
       "leverage": 2,
-      "current_price": 1525.81137931,
+      "current_price": 1527.49,
       "margin": 221.24745,
-      "pnl_usd": -30.52582758,
-      "roe_pct": -13.797143234871182,
+      "pnl_usd": -30.0726,
+      "roe_pct": -13.59229225014797,
       "liquidation": 823.82875257,
       "stop_price": 905.09,
       "tag": "알트 칸",
@@ -335,10 +335,10 @@
         "contracts": 0.27,
         "entry_price": 1638.87,
         "leverage": 2,
-        "current_price": 1525.81137931,
+        "current_price": 1527.49,
         "margin": 221.24745,
-        "pnl_usd": -30.52582758,
-        "roe_pct": -13.797143234871182,
+        "pnl_usd": -30.0726,
+        "roe_pct": -13.59229225014797,
         "liquidation": 823.82875257,
         "stop_price": 905.09,
         "tag": "알트 칸",
@@ -355,12 +355,12 @@
     "spot_qty": 6e-06,
     "spot_position": null,
     "cash_usdt": 1461.07,
-    "total_asset_usdt": 1430.83,
-    "total_asset_krw": 1898431.0,
-    "btc_price": 47150.0,
-    "pnl_usd": -30.53,
-    "roe_pct": -13.8,
-    "pnl_total_pct": -2.13,
-    "profit_pct": -22.7
+    "total_asset_usdt": 1431.29,
+    "total_asset_krw": 1899032.0,
+    "btc_price": 47192.8,
+    "pnl_usd": -30.07,
+    "roe_pct": -13.59,
+    "pnl_total_pct": -2.1,
+    "profit_pct": -22.67
   }
 }
