@@ -1,9 +1,9 @@
 {
-  "timestamp": "2027-01-02 20:28:07",
+  "timestamp": "2027-01-02 20:30:07",
   "risk": {
     "weights": {
       "KR": 0.4192,
-      "US": 0.4184,
+      "US": 0.4183,
       "COIN": 0.1625
     },
     "target": {
@@ -13,7 +13,7 @@
     },
     "drift": {
       "KR": 0.0192,
-      "US": 0.0184,
+      "US": 0.0183,
       "COIN": -0.0375
     },
     "drawdown": -0.0897,
@@ -21,11 +21,11 @@
     "day_change": {
       "KR": 0.0,
       "US": 0.0,
-      "COIN": -0.014
+      "COIN": -0.0139
     },
     "alerts": []
   },
-  "total_net_worth_krw": 11698724.0,
+  "total_net_worth_krw": 11698864.0,
   "exchange_rate": 1326.800048828125,
   "kr_minervini": {
     "status": "RUNNING",
@@ -313,10 +313,10 @@
       "contracts": 0.27,
       "entry_price": 1638.87,
       "leverage": 2,
-      "current_price": 1531.59,
+      "current_price": 1531.98,
       "margin": 221.24745,
-      "pnl_usd": -28.9656,
-      "roe_pct": -13.09194750041187,
+      "pnl_usd": -28.8603,
+      "roe_pct": -13.044353731534532,
       "liquidation": 823.82875257,
       "stop_price": 905.09,
       "tag": "알트 칸",
@@ -335,10 +335,10 @@
         "contracts": 0.27,
         "entry_price": 1638.87,
         "leverage": 2,
-        "current_price": 1531.59,
+        "current_price": 1531.98,
         "margin": 221.24745,
-        "pnl_usd": -28.9656,
-        "roe_pct": -13.09194750041187,
+        "pnl_usd": -28.8603,
+        "roe_pct": -13.044353731534532,
         "liquidation": 823.82875257,
         "stop_price": 905.09,
         "tag": "알트 칸",
@@ -355,12 +355,12 @@
     "spot_qty": 6e-06,
     "spot_position": null,
     "cash_usdt": 1461.07,
-    "total_asset_usdt": 1432.39,
-    "total_asset_krw": 1900501.0,
-    "btc_price": 47201.7,
-    "pnl_usd": -28.97,
-    "roe_pct": -13.09,
-    "pnl_total_pct": -2.02,
+    "total_asset_usdt": 1432.5,
+    "total_asset_krw": 1900641.0,
+    "btc_price": 47201.8,
+    "pnl_usd": -28.86,
+    "roe_pct": -13.04,
+    "pnl_total_pct": -2.01,
     "profit_pct": -22.61
   }
 }
