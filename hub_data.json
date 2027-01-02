@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02 17:10:07",
+  "timestamp": "2027-01-02 17:12:09",
   "risk": {
     "weights": {
       "KR": 0.4193,
@@ -21,11 +21,11 @@
     "day_change": {
       "KR": 0.0,
       "US": 0.0,
-      "COIN": -0.015
+      "COIN": -0.0153
     },
     "alerts": []
   },
-  "total_net_worth_krw": 11696673.0,
+  "total_net_worth_krw": 11696132.0,
   "exchange_rate": 1326.800048828125,
   "kr_minervini": {
     "status": "RUNNING",
@@ -300,11 +300,11 @@
     "status": "RUNNING",
     "stale": false,
     "fund_today": -0.03,
-    "fund_total": 87.6,
+    "fund_total": 87.59,
     "fund_since": "12-18",
     "realized_total": -320.27,
     "fee_total": -6.27,
-    "settled_total": -238.94,
+    "settled_total": -238.95,
     "strategy_name": "213ABC-90+알트 칸 · 실전",
     "market": "COIN",
     "position": {
@@ -313,16 +313,16 @@
       "contracts": 0.27,
       "entry_price": 1638.87,
       "leverage": 2,
-      "current_price": 1525.87,
+      "current_price": 1524.36,
       "margin": 221.24745,
-      "pnl_usd": -30.51,
-      "roe_pct": -13.789989443946135,
+      "pnl_usd": -30.9177,
+      "roe_pct": -13.974262754214795,
       "liquidation": 823.82875257,
       "stop_price": 905.09,
       "tag": "알트 칸",
       "mode": "REAL",
-      "fund_today": -0.026,
-      "fund_held": -0.0685,
+      "fund_today": -0.0328,
+      "fund_held": -0.0753,
       "entry_time": "12-31 22:01",
       "sector": "암호화폐",
       "reason": "일봉 종가가 SMA100 위 (추세보유 슬리브 진입) · 목표 레버리지 2.00x · ATR 845",
@@ -335,16 +335,16 @@
         "contracts": 0.27,
         "entry_price": 1638.87,
         "leverage": 2,
-        "current_price": 1525.87,
+        "current_price": 1524.36,
         "margin": 221.24745,
-        "pnl_usd": -30.51,
-        "roe_pct": -13.789989443946135,
+        "pnl_usd": -30.9177,
+        "roe_pct": -13.974262754214795,
         "liquidation": 823.82875257,
         "stop_price": 905.09,
         "tag": "알트 칸",
         "mode": "REAL",
-        "fund_today": -0.026,
-        "fund_held": -0.0685,
+        "fund_today": -0.0328,
+        "fund_held": -0.0753,
         "entry_time": "12-31 22:01",
         "sector": "암호화폐",
         "reason": "일봉 종가가 SMA100 위 (추세보유 슬리브 진입) · 목표 레버리지 2.00x · ATR 845",
@@ -355,12 +355,12 @@
     "spot_qty": 6e-06,
     "spot_position": null,
     "cash_usdt": 1461.07,
-    "total_asset_usdt": 1430.85,
-    "total_asset_krw": 1898450.0,
-    "btc_price": 46991.4,
-    "pnl_usd": -30.51,
-    "roe_pct": -13.79,
-    "pnl_total_pct": -2.13,
-    "profit_pct": -22.69
+    "total_asset_usdt": 1430.44,
+    "total_asset_krw": 1897909.0,
+    "btc_price": 46943.3,
+    "pnl_usd": -30.92,
+    "roe_pct": -13.97,
+    "pnl_total_pct": -2.16,
+    "profit_pct": -22.72
   }
 }
