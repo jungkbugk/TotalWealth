@@ -1,10 +1,10 @@
 {
-  "timestamp": "2027-01-02 16:52:07",
+  "timestamp": "2027-01-02 16:54:07",
   "risk": {
     "weights": {
-      "KR": 0.4194,
+      "KR": 0.4193,
       "US": 0.4185,
-      "COIN": 0.1621
+      "COIN": 0.1622
     },
     "target": {
       "US": 0.4,
@@ -12,20 +12,20 @@
       "COIN": 0.2
     },
     "drift": {
-      "KR": 0.0194,
+      "KR": 0.0193,
       "US": 0.0185,
-      "COIN": -0.0379
+      "COIN": -0.0378
     },
-    "drawdown": -0.0901,
+    "drawdown": -0.09,
     "peak_krw": 12852184.0,
     "day_change": {
       "KR": 0.0,
       "US": 0.0,
-      "COIN": -0.0164
+      "COIN": -0.0158
     },
     "alerts": []
   },
-  "total_net_worth_krw": 11693997.0,
+  "total_net_worth_krw": 11695140.0,
   "exchange_rate": 1326.800048828125,
   "kr_minervini": {
     "status": "RUNNING",
@@ -313,10 +313,10 @@
       "contracts": 0.27,
       "entry_price": 1638.87,
       "leverage": 2,
-      "current_price": 1518.38,
+      "current_price": 1521.57,
       "margin": 221.24745,
-      "pnl_usd": -32.5323,
-      "roe_pct": -14.704033877000617,
+      "pnl_usd": -31.671,
+      "roe_pct": -14.31474125464497,
       "liquidation": 823.80346244,
       "stop_price": 905.09,
       "tag": "알트 칸",
@@ -335,10 +335,10 @@
         "contracts": 0.27,
         "entry_price": 1638.87,
         "leverage": 2,
-        "current_price": 1518.38,
+        "current_price": 1521.57,
         "margin": 221.24745,
-        "pnl_usd": -32.5323,
-        "roe_pct": -14.704033877000617,
+        "pnl_usd": -31.671,
+        "roe_pct": -14.31474125464497,
         "liquidation": 823.80346244,
         "stop_price": 905.09,
         "tag": "알트 칸",
@@ -355,12 +355,12 @@
     "spot_qty": 6e-06,
     "spot_position": null,
     "cash_usdt": 1461.08,
-    "total_asset_usdt": 1428.83,
-    "total_asset_krw": 1895774.0,
-    "btc_price": 46724.3,
-    "pnl_usd": -32.53,
-    "roe_pct": -14.7,
-    "pnl_total_pct": -2.28,
-    "profit_pct": -22.8
+    "total_asset_usdt": 1429.69,
+    "total_asset_krw": 1896917.0,
+    "btc_price": 46779.9,
+    "pnl_usd": -31.67,
+    "roe_pct": -14.31,
+    "pnl_total_pct": -2.22,
+    "profit_pct": -22.76
   }
 }
